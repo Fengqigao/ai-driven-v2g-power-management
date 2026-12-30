@@ -1,0 +1,13 @@
+{
+  "records": 35040,
+  "aligned_records": 34367,
+  "train": 23855,
+  "validation": 3504,
+  "test": 7008,
+  "max_iterations": 100,
+  "seed": 2026,
+  "daily_lag": 96,
+  "weekly_lag": 672,
+  "kalman_process_noise": 5,
+  "kalman_measurement_noise": 2
+}
