@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+results/
+/data/Union2021-2022.xlsx
+/data/Union2021-2022-2.xlsx
